@@ -1,21 +1,19 @@
-Home/Landing
+Home
 
-References
+Dashboard
 
 Glossary & Definitions
+
+Navigation Bar and Notifications
+
+References
 
 Process, Interface, and Task:
 
 User Authentication
 
-Dashboard
-
 Inventory
 
 Shelf Friends
-
-Notifications
-
-Navbar
 
 Settings
