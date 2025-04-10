@@ -9,14 +9,14 @@ ShelfFriends displays the friends that you have made as well as allows to you ad
 ### adding friends
 The intial frineds list will be empty In order to add a friend you must know there unique ID assinged to them.
 
-<img src="./ScreenShots/intialFriendslist.png" width="565" height="150"
+<img src="./ScreenShots/intialFriendslist.png" 
 alt="blank friends list">
 
 *Image of blank Friends list*
 
 Once you have received your friends ID you can input it their ID into the Enter Friend ID feild and press the add friend button.
 
-<img src="./ScreenShots/addingfreind.png" width="500" height = "150"
+<img src="./ScreenShots/addingfreind.png"
 alt="image of of inputing freind id into the friendID feild">
 
 *Image of adding friend id*
