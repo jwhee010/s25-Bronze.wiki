@@ -23,7 +23,8 @@ alt="image of of inputing freind id into the friendID feild">
 
 Once you press the add friend button, your friends first name, last name, and username will apper in your friends list.
 
-<img src="./ScreenShots/friendsAdded.png" width="550" height="250">
+<img src="./ScreenShots/friendsAdded.png" 
+alt="Friend added to the friends list">
 
 *Image of freind added*
 
