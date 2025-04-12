@@ -1,6 +1,6 @@
 # User Authentication
 
-#### **Authors:** Jaylen Wheeler
+**Authors:** Jaylen Wheeler
 
 ## Login
 
