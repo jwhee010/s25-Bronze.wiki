@@ -1,19 +1,27 @@
-Home
+[Home](https://github.com/jwhee010/s25-Bronze/wiki)
 
-Dashboard
+[References]
 
-Glossary & Definitions
+[Dashboard]
 
-Navigation Bar and Notifications
+[Glossary and Definitions]
 
-References
+[Table of Contents]
 
-Process, Interface, and Task:
+[Processes]
 
-User Authentication
+[Tasks]
 
-Inventory
+[Interfaces]
 
-Shelf Friends
+[User Authentication]
 
-Settings
+[Dashboard]
+
+[Navigation Bar and Notifications]
+
+[Inventory]
+
+[Shelf Friends]
+
+[Settings]
