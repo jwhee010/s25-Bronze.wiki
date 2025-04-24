@@ -10,4 +10,5 @@
 ### 6.4 [Inventory](https://github.com/jwhee010/s25-Bronze/wiki/Inventory)
 ### 6.5 [Shelf Friends](https://github.com/jwhee010/s25-Bronze/wiki/ShelfFreinds)
 ### 6.6 [Settings](https://github.com/jwhee010/s25-Bronze/wiki/Settings)
-## 6. [Tasks](https://github.com/jwhee010/s25-Bronze/wiki/Tasks)
+### 6.7 [Information](https://github.com/jwhee010/s25-Bronze/wiki/Information)
+## 7. [Tasks](https://github.com/jwhee010/s25-Bronze/wiki/Tasks)
