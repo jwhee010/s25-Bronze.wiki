@@ -1,4 +1,4 @@
-# Home
+# 1. Home
 
 **Authors:** Jaylen Wheeler
 
