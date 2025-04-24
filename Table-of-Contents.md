@@ -1,27 +1,25 @@
 [Home](https://github.com/jwhee010/s25-Bronze/wiki)
 
-[References]
+[References](https://github.com/jwhee010/s25-Bronze/wiki/References)
 
-[Dashboard]
+[Glossary and Definitions](https://github.com/jwhee010/s25-Bronze/wiki/Glossary-and-Definitions)
 
-[Glossary and Definitions]
+[Table of Contents](https://github.com/jwhee010/s25-Bronze/wiki/Table-of-Contents)
 
-[Table of Contents]
+[Processes](https://github.com/jwhee010/s25-Bronze/wiki/Processes)
 
-[Processes]
+[Tasks](https://github.com/jwhee010/s25-Bronze/wiki/Tasks)
 
-[Tasks]
+Interfaces:
 
-[Interfaces]
+[User Authentication](https://github.com/jwhee010/s25-Bronze/wiki/User-Authentication)
 
-[User Authentication]
+[Dashboard](https://github.com/jwhee010/s25-Bronze/wiki/Dashboard)
 
-[Dashboard]
+[Navigation Bar and Notifications](https://github.com/jwhee010/s25-Bronze/wiki/Navigation-Bar-and-Notifications)
 
-[Navigation Bar and Notifications]
+[Inventory](https://github.com/jwhee010/s25-Bronze/wiki/Inventory)
 
-[Inventory]
+[Shelf Friends](https://github.com/jwhee010/s25-Bronze/wiki/ShelfFreinds)
 
-[Shelf Friends]
-
-[Settings]
+[Settings](https://github.com/jwhee010/s25-Bronze/wiki/Settings)
