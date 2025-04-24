@@ -12,7 +12,7 @@
 
 7.Interfaces:
 
-&nbsp;7.1[User Authentication](https://github.com/jwhee010/s25-Bronze/wiki/User-Authentication)
+7.1[User Authentication](https://github.com/jwhee010/s25-Bronze/wiki/User-Authentication)
 
 7.2[Dashboard](https://github.com/jwhee010/s25-Bronze/wiki/Dashboard)
 
