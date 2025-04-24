@@ -1,16 +1,16 @@
-1.[Home](https://github.com/jwhee010/s25-Bronze/wiki)
+1. [Home](https://github.com/jwhee010/s25-Bronze/wiki)
 
-2.[References](https://github.com/jwhee010/s25-Bronze/wiki/References)
+2. [References](https://github.com/jwhee010/s25-Bronze/wiki/References)
 
-3.[Glossary and Definitions](https://github.com/jwhee010/s25-Bronze/wiki/Glossary-and-Definitions)
+3. [Glossary and Definitions](https://github.com/jwhee010/s25-Bronze/wiki/Glossary-and-Definitions)
 
-4.[Table of Contents](https://github.com/jwhee010/s25-Bronze/wiki/Table-of-Contents)
+4. [Table of Contents](https://github.com/jwhee010/s25-Bronze/wiki/Table-of-Contents)
 
-5.[Processes](https://github.com/jwhee010/s25-Bronze/wiki/Processes)
+5. [Processes](https://github.com/jwhee010/s25-Bronze/wiki/Processes)
 
-6.[Tasks](https://github.com/jwhee010/s25-Bronze/wiki/Tasks)
+6. [Tasks](https://github.com/jwhee010/s25-Bronze/wiki/Tasks)
 
-7.Interfaces:
+7. Interfaces:
 
 - 7.1[User Authentication](https://github.com/jwhee010/s25-Bronze/wiki/User-Authentication)
 
