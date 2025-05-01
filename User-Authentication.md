@@ -8,9 +8,11 @@ When opening the application, the user is directed to the login page. The login 
 
 If the user does not have an existing account, they can utilize the "Register Now" button that will redirect them to the registration page.
 
-*Image of Login Page*  
+ 
 
 <img src="./ScreenShots/loginPage.png" width="auto" height="auto" alt="An image of the login page">  
+
+*Image of Login Page* 
 
 ## Registration
 
@@ -27,6 +29,7 @@ After clicking the "Register" button, if the user does not enter a unique userna
 
 Upon successful account creation, the user can navigate to the login page by using the "Back to Login" button.
 
-*Image of Registration Page*
 
 <img src="./ScreenShots/registrationPage.png" width="auto" height="auto" alt="An image of the login page">  
+
+*Image of Registration Page*
