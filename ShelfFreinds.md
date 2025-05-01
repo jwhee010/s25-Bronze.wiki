@@ -1,7 +1,7 @@
 # Shelf Friends
 #### **Authors:** Andrew Benham
 ---
-### Shelf Freinds allows user to make, remove, and message friends. As well as well as share and request food items with their friends
+Shelf Freinds allows user to make, remove, and message friends. As well as well as share and request food items with their friends
 
 <img src="./ScreenShots/defaultShelfFriendPage.png" alt="image of new users default shelf friends page">
 
@@ -18,7 +18,7 @@ The user will be able to add frineds by either recieving the **Friend ID** of pe
 
 *Image of inserted **Friend ID** and **Add Friends** button*
 
-Once the user add a valid **Friend ID** and clicks the **Add Friend** button the user with the corresponding **Friend ID** will be added to the used "Your Friends" list.
+Once the user adds a valid **Friend ID** and clicks the **Add Friend** button the user with the corresponding **Friend ID** will be added to the users **Your Friends** list.
 
 <img src="./ScreenShots/addFriendPart3.png" alt="image showing friends list after adding a friend">
 
@@ -59,13 +59,34 @@ Once you have added some food items to your inventory, a list of food items that
 
 *Image of **Share Your Food** list*
 
-
 ### Make you food Sharable
-In the "Share Your Food" list are food items that you have added to your inventory. If you want to share a particular food you can click the **Share** button next to the corresponding food item. 
+In the **Share Your Food** list are food items that you have added to your inventory. If you want to share a particular food you can click the **Share** button next to the corresponding food item. 
 
 <img src="./ScreenShots/shareFoodPart2.png" alt="image highlighting ahre button">
 
 *Image of **Share Your Food** list*
+
+### Unsharing Food Marked for sharing
+If a user decided that they do not want to share a food item any longer they can click the **Cancel** button next in your **Share Your Food** list to the food item that they do not want to share anymore. When the **Cancel** button is clicked the food item is not longer displayed to the users friends and any requests that are made for that food item are deleted.
+
+<img src="./ScreenShots/cancelingSharedFood.png" alt="image highlighting cancel button for shared food items">
+
+*Image of **Share Your Food** *
+
+
+### Requesting Food
+In the **Request Friends Food** list is food items that the users friends have marked to share. If the user sees any food that they would like to have they can click the **Request** button next that food item. When the **Request** button is clicked a request for that fooed item will be sent to their friend.
+
+<img src="./ScreenShots/sendRequest.png" alt="image highlighting the request button under the request friends food table">
+
+*Image of **Request Friends Food** list*
+
+### Canceling a Food Request
+If the user decides that they no longer want the food that they requested from one of their friends, they can simply click the cancel button next to the food item that they requested. This will delete the request that was sent to their friend for that food item.
+
+<img src="./ScreenShots/cancelingRequest.png" alt="image higlighting cancel button for request friends food table">
+
+*Image of **Request Friends Food** list*
 
 ### Accepting Requests
 Once clicked the food item will appear in your Friends "Request friens food" list where they can then request the food item your have marked as sharable. You will recieve these requests for your shareable food items in your "Food Request" list. Once you and your friend exchange the food item you can click the "Accept" button next to the correspond food item and friend that you gave the food item to.
