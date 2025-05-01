@@ -74,6 +74,12 @@ Once clicked the food item will appear in your Friends "Request friens food" lis
 
 *Image of the **Food Request** list*
 
-When the "Accept" button is clicked, the food item is transfered from your inventory to the requesting friends inventory, that you have just shared the food with.
+When the **Accept** button is clicked, the food item is transfered from your inventory to the requesting friends inventory, that you have just shared the food with.
 
-*Image of Before and after of **Inventory**, After request has been accpeted*
+<img src="./ScreenShots/beforeShare.png" alt="image showing inventory before request is accepted">
+
+*Image of users **Inventory** Before request has been accepted*
+
+<img src="./ScreenShots/accpetRequest.png" alt="image showing inventory after request has been accepted">
+
+*Image of users **Inventory** After request has been accepted*
