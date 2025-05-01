@@ -1,1 +1,4 @@
 # Information
+#### **Authors:** Colin Thoe
+
+LivelyShelfs Information feature will inform the user of environmentally safe and sustainable methods to dispose of their food waste. It will utilize a web-crawling API to scrape this information from the internet. This will allow the Information feature to remain current and display the best practices for eco-friendly food disposal in real-time. The goal of this system is to help the user ensure that they are being environmentally cautious with any incidental food they do waste, even as the main elements of LivelyShelfs attempt to reduce their overall waste.
