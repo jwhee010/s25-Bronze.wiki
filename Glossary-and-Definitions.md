@@ -1,4 +1,4 @@
-# Inventory
+# Glossary and Definitions
 #### **Authors:** Colin Thoe
 
 API: Also known as "Application Programming Interface" it is a protocol that allows for different software applications to communicate with one another.
