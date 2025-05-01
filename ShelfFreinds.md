@@ -28,13 +28,13 @@ Once the user add a valid **Friend ID** and clicks the **Add Friend** button the
 
 The user will be able to remove friends from their friends list. They can do this by clicking the remove button next to the friend that they wish to remove.
 
-<img src="/ScreenShots/removingFriendPart1.png" alt="image higlighting the remove friend button">
+<img src="./ScreenShots/removingFriendPart1.png" alt="image higlighting the remove friend button">
 
 *Image of **Your Friends** list*
 
 Once the remove button has been clicked the freind will be removed from the users **Your Friends** list.
 
-<img src="/ScreenShots/removingFriendPart2.png" alt="image of friends list after friend has been removed">
+<img src="./ScreenShots/removingFriendPart2.png" alt="image of friends list after friend has been removed">
 
 *Image of **Your Friends** list after freind is removed*
 
