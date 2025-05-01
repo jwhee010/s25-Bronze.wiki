@@ -1,3 +1,5 @@
+**Authors:** Michael Nguyen
+
 1. [Home](https://github.com/jwhee010/s25-Bronze/wiki)
 
 2. [Table of Contents](https://github.com/jwhee010/s25-Bronze/wiki/Table-of-Contents)
