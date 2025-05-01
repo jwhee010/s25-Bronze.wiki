@@ -70,6 +70,8 @@ In the "Share Your Food" list are food items that you have added to your invento
 ### Accepting Requests
 Once clicked the food item will appear in your Friends "Request friens food" list where they can then request the food item your have marked as sharable. You will recieve these requests for your shareable food items in your "Food Request" list. Once you and your friend exchange the food item you can click the "Accept" button next to the correspond food item and friend that you gave the food item to.
 
+<img src="./ScreenShots/accpetRequest.png" alt="image highlighting accpet button">
+
 *Image of the **Food Request** list*
 
 When the "Accept" button is clicked, the food item is transfered from your inventory to the requesting friends inventory, that you have just shared the food with.
