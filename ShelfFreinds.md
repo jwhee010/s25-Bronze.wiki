@@ -1,60 +1,77 @@
-# ShelfFriends
+# Shelf Friends
 #### **Authors:** Andrew Benham
 ---
-### ShelfFreinds allows user to make and chat with friends as well as share food with them
+### ShelfFreinds allows user to make, remove, and message friends. As well as well as share and request food items with their friends\
 
-## My Friends
-ShelfFriends displays the friends that you have made as well as allows to you add friends.
+<img src="./ScreenShots/defaultShelfFriendPage.png" alt="image of new users default shelf friends page">
+
+*Image of default **Shelf Friends** page*
+
 
 ### Adding friends
-The intial frineds list will be empty In order to add a friend you must know there unique ID assinged to them.
+The user will be able to add frineds by either recieving the **Friend ID** of people that they know who are LivelyShelfs users. The user can then input the **Friend ID** into the "Enter friend ID" feild and then click the **Add Friend** button.
+<img src="./ScreenShots/addFriendPart1.png" alt="image higlighting where to friend ID and Add Friend Friend button">
 
-<img src="./ScreenShots/intialFriendslist.png" 
-alt="blank friends list">
+*Image of where to insert **Friend ID***
 
-*Image of blank Friends list*
+<img src="./ScreenShots/addFriendPart2.png" alt="image higlihgint the Add Friend button">
 
-Once you have received your friends ID you can input it their ID into the Enter Friend ID feild and press the add friend button.
+*Image of inserted **Friend ID** and **Add Friends** button*
 
-<img src="./ScreenShots/addingfriend.png"
-alt="image of of inputing freind id into the friendID feild and arrow pointing at the button">
+Once the user add a valid **Friend ID** and clicks the **Add Friend** button the user with the corresponding **Friend ID** will be added to the used "Your Friends" list.
 
-*Image of adding friend id*
+<img src="./ScreenShots/addFriendPart3.png" alt="image showing friends list after adding a friend">
 
-Once you press the add friend button, your friends first name, last name, and username will apper in your friends list.
-
-<img src="./ScreenShots/friendsAdded.png" 
-alt="Friend added to the friends list">
-
-*Image of freind added*
+*Image of **Your Friends** list with Friend added*
 
 ### Removing Freinds
 
-Removing a friends is as simple as pressing the remove button that is next to the friend you want to remove.
+The user will be able to remove friends from their friends list. They can do this by clicking the remove button next to the friend that they wish to remove.
 
-<img src="./ScreenShots/removingFriends.png"
-alt="friends list with arrow pointing to remove but">
-*Image shows button to press to remove friend*
+<img src="/ScreenShots/removingFriendPart1.png" alt="image higlighting the remove friend button">
 
+*Image of **Your Friends** list*
 
-Once the remove button is pressed the friend is removed from your friends list.
+Once the remove button has been clicked the freind will be removed from the users **Your Friends** list.
 
-<img src="./ScreenShots/intialFriendslist.png">
+<img src="/ScreenShots/removingFriendPart2.png" alt="image of friends list after friend has been removed">
 
-*Imagine of friends removed*
+*Image of **Your Friends** list after freind is removed*
+
+### Messaging your friends
+Communication is an important part of sharing food with your ShelfFriends. Next to every friend is a messaging button. When the **Message** button is clicke the user will be taken to the messaging page between the user and the specific friend.
+
+<img src="./ScreenShots/messagingFreindPart1.png" alt="image highlighing the message friend button">
+
+*Image of Messaging Button*
+
+In this messaging page the user will be able to send chats with their friend as well as review messages that have been previously sent between them and their friend. The user will able to return to the Shelf Friends page by clicking the **Go Back** button on the messaging page
+
+<img src="./ScreenShots/messagingFriendPart2.png" alt="image showing the messages page that the user is taken to when the messaging button is pressed">
+
+*Image of Messaging Page*
 
 ## Sharing Food
-One of the key aspects of ShelfFriends is the ability to share food that you may not use with friends that may want to.
+One of the key aspects of ShelfFriends is the ability to share food that you may not get a chance to use with friends that will use it.
+Once you have added some food items to your inventory, a list of food items that are not expired will appear in your **Share Your Food** list.
+
+<img src="./ScreenShots/shareFoodPart1.png" alt="image higlighting share food section">
+
+*Image of **Share Your Food** list*
+
 
 ### Make you food Sharable
-A list of you food is displayed 
+In the "Share Your Food" list are food items that you have added to your inventory. If you want to share a particular food you can click the **Share** button next to the corresponding food item. 
 
-### Requsting Freinds Food
+<img src="./ScreenShots/shareFoodPart2.png" alt="image highlighting ahre button">
 
-### Accepting Freinds Requests
+*Image of **Share Your Food** list*
 
+### Accepting Requests
+Once clicked the food item will appear in your Friends "Request friens food" list where they can then request the food item your have marked as sharable. You will recieve these requests for your shareable food items in your "Food Request" list. Once you and your friend exchange the food item you can click the "Accept" button next to the correspond food item and friend that you gave the food item to.
 
-## Chat with your friends
-Communication is an important part of sharing food with your ShelfFriends. This chat will allow you to notifiy your friends on where to share food and how 
+*Image of the **Food Request** list*
 
+When the "Accept" button is clicked, the food item is transfered from your inventory to the requesting friends inventory, that you have just shared the food with.
 
+*Image of Before and after of **Inventory**, After request has been accpeted*
