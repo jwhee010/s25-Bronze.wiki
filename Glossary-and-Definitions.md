@@ -1,3 +1,6 @@
+# Inventory
+#### **Authors:** Colin Thoe
+
 API: Also known as "Application Programming Interface" it is a protocol that allows for different software applications to communicate with one another.
 
 Community Hub: A part of LivelyShelfs that helps bring the community together and allows user interaction to share sustainable habits and tips.
