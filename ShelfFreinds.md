@@ -66,16 +66,22 @@ In the **Share Your Food** list are food items that you have added to your inven
 
 *Image of **Share Your Food** list*
 
-### Unsharing Food Marked for sharing
+### Unsharing food marked for sharing
 If a user decided that they do not want to share a food item any longer they can click the **Cancel** button next in your **Share Your Food** list to the food item that they do not want to share anymore. When the **Cancel** button is clicked the food item is not longer displayed to the users friends and any requests that are made for that food item are deleted.
 
 <img src="./ScreenShots/cancelingSharedFood.png" alt="image highlighting cancel button for shared food items">
 
-*Image of **Share Your Food** *
+*Image of **Share Your Food** list*
 
+## Requesting Food
+In the **Request Friends Food** list is food items that the users friends have marked to share. The user can send requests for these food items from their friends.
 
-### Requesting Food
-In the **Request Friends Food** list is food items that the users friends have marked to share. If the user sees any food that they would like to have they can click the **Request** button next that food item. When the **Request** button is clicked a request for that fooed item will be sent to their friend.
+<img src="./ScreenShots/requestsTable.png" alt="image of the request friends food table highlighted">
+
+*Image of **Shelf Friends** page*
+
+### Sending a Food Requset
+If the user sees any food that they would like to have they can click the **Request** button next that food item. When the **Request** button is clicked a request for that fooed item will be sent to their friend.
 
 <img src="./ScreenShots/sendRequest.png" alt="image highlighting the request button under the request friends food table">
 
@@ -88,7 +94,7 @@ If the user decides that they no longer want the food that they requested from o
 
 *Image of **Request Friends Food** list*
 
-### Accepting Requests
+## Accepting Requests
 Once clicked the food item will appear in your Friends "Request friens food" list where they can then request the food item your have marked as sharable. You will recieve these requests for your shareable food items in your "Food Request" list. Once you and your friend exchange the food item you can click the "Accept" button next to the correspond food item and friend that you gave the food item to.
 
 <img src="./ScreenShots/accpetRequest.png" alt="image highlighting accpet button">
@@ -100,3 +106,7 @@ When the **Accept** button is clicked, the food item is transfered from your inv
 <img src="./ScreenShots/afterAcceptingRequest.png" alt="image showing inventory before request is accepted">
 
 *Image of **Shelf Friends** after accepting a request*
+
+
+
+
