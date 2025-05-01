@@ -14,6 +14,12 @@
 + To close the report, the user can click anywhere on the screen outside of the report box.
 + To view the report after it has closed, the user can click on the "View Report" button.
 
+### View Trend Graphs
++ The user can view Yearly Waste Trends, seeing a visual representation of their food waste throughout the current year.
++ The user can view Shared Item Consumption Trends, observing the total quantities of different shared food items consumed.
++ The user can view the Top Wasted Items Trend, identifying the most significant contributors to their household's food waste.
++ The user can view the Top Shared Items Trend, understanding which shared items are most frequently used.
+
 ### Begin an Inventory
 + After clicking the "Inventory" button on the left-hand navigation bar, the user will be directed to the inventory page.
 + By clicking the "Add to Inventory" button on the right-hand side of the screen, the user will be able to view the "Add to Inventory" form that will allow them to enter information regarding a food item.
