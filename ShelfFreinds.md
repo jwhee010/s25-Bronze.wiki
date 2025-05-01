@@ -1,7 +1,7 @@
 # Shelf Friends
 #### **Authors:** Andrew Benham
 ---
-### ShelfFreinds allows user to make, remove, and message friends. As well as well as share and request food items with their friends\
+### Shelf Freinds allows user to make, remove, and message friends. As well as well as share and request food items with their friends
 
 <img src="./ScreenShots/defaultShelfFriendPage.png" alt="image of new users default shelf friends page">
 
