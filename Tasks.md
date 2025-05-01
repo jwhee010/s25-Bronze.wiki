@@ -1,6 +1,6 @@
 # Tasks
 
-**Authors:** Jaylen Wheeler, Asia Gillispie
+**Authors:** Jaylen Wheeler, Asia Gillispie, Chase Murray
 
 ### Account Creation
 + When the user is at the Login page in the application and they do not have an account, they have to click on the “Register Now” button to be taken to the Registration page.
