@@ -80,6 +80,6 @@ When the **Accept** button is clicked, the food item is transfered from your inv
 
 *Image of users **Inventory** Before request has been accepted*
 
-<img src="./ScreenShots/accpetRequest.png" alt="image showing inventory after request has been accepted">
+<img src="./ScreenShots/afterShare.png" alt="image showing inventory after request has been accepted">
 
 *Image of users **Inventory** After request has been accepted*
