@@ -38,7 +38,7 @@ Once the remove button has been clicked the friend will be removed from the user
 
 *Image of **Your Friends** list after friend is removed*
 
-### Messaging your friends
+### Messaging Your Friends
 Communication is an important part of sharing food with your ShelfFriends. Next to every friend is a messaging button. When the **Message** button is clicked the user will be taken to the messaging page between the user and that specific friend.
 
 <img src="./ScreenShots/messagingFreindPart1.png" alt="image highlighing the message friend button">
