@@ -37,7 +37,7 @@
 - To leave the recommendations page the user can click on any of the other links on the navbar to go to a different page.
 
 ### Share with Friends
-- If a user has food they wish to share they can mark the food item as shareable by clicking the share button next to the food item.
+- If a user has food that they wish to share, they can mark the food item as shareable by clicking the share button next to the food item.
 - The food item will then appear in their friends' Shelf Friends section as a food item they can request.
-- The user's friends can then send a request, by clicking the request button next to the food item that the user has set as shareable.
-- Then the user can accept one of the requests when they have given the food item to a Shelf Friend by clicking the accept button next to the request with the food item and Shelf Friend they are sharing with.
+- The user's friends can then send a request by clicking the request button next to the food item that the user has set as shareable.
+- Then the user can accept one of these requests when they have given the food item to a Shelf Friend by clicking the accept button next to the request with the food item and Shelf Friend they are sharing with.
