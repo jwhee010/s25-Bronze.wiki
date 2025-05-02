@@ -1,6 +1,6 @@
 # Processes
 
-**Authors:** Asia Gillispie, Colin Thoe, Roman Pena
+**Authors:** Asia Gillispie, Colin Thoe, Roman Pena,  Andrew Benham, Michael Nguyen, Jaylen Wheeler
 
 ### Add Item to Inventory
 
@@ -13,6 +13,14 @@ The Remove Item from Inventory process will allow the user to remove items from 
 ### Consume or Spoil Food
 
 If the user needs mark food from their inventory as consumed or spoiled they first need to navigate other the inventory page. From there users can click on the Consumed/Spoiled Form. They can select the food item from their inventory via a drop down menu. Users can either manually enter the quantity of food items they wish to affect or use arrow keys to change the quantity. Finally they can click on consumed or spoiled if they used the food or wasted the food. If they wish to exit the form without submitting they can click the cancel button.
+
+### Add Friends
+
+Users can connect with others by entering their friend id in the "enter friend id" field and selecting the add button. Once a friendship is established, they can interact and share food within their network.
+
+### Remove Friends
+
+The user will be able to view their added friends on the friends list display within the Shelf Friends page. The user can click on the remove button to the right of the user that they want to cease friendships with. The friend’s list will then update and refresh the display so that it doesn’t show the other user anymore.
 
 ### Request Food
 

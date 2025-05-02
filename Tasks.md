@@ -1,6 +1,6 @@
 # Tasks
 
-**Authors:** Jaylen Wheeler, Asia Gillispie, Chase Murray, Roman Pena
+**Authors:** Jaylen Wheeler, Asia Gillispie, Chase Murray, Roman Pena, Michael Nguyen, Andrew Benham
 
 ### Account Creation
 
@@ -36,7 +36,14 @@
 - At the top of the recommendations page the user can see food items they have that are spoiling soon. Scrolling down the user can see recipes that make use of food items that will expire soon. The recipes include the ingredients they will need and directions to follow.
 - To leave the recommendations page the user can click on any of the other links on the navbar to go to a different page.
 
+### Create Friendships
+
+- The user will click on the Share Friends within the navigation bar on the left side of the web application. 
+- The user will then input into the search bar the friend’s user ID and select the submit button to search them up and add them to a friendship.
+- The other users will then be displayed within the friends list to show a successful friendship connection.
+
 ### Share with Friends
+
 - If a user has food that they wish to share, they can mark the food item as shareable by clicking the share button next to the food item.
 - The food item will then appear in their friends' Shelf Friends section as a food item they can request.
 - The user's friends can then send a request by clicking the request button next to the food item that the user has set as shareable.
