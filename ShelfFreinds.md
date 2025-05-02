@@ -95,7 +95,7 @@ If the user decides that they no longer want the food that they requested from o
 *Image of **Request Friends Food** list*
 
 ## Accepting Requests
-Once clicked the food item will appear in your Friends "Request friens food" list where they can then request the food item your have marked as sharable. You will recieve these requests for your shareable food items in your "Food Request" list. Once you and your friend exchange the food item you can click the "Accept" button next to the correspond food item and friend that you gave the food item to.
+Once clicked the food item will appear in your Friends "Request friends food" list where they can then request the food item your have marked as sharable. You will recieve these requests for your shareable food items in your "Food Request" list. Once you and your friend exchange the food item you can click the "Accept" button next to the correspond food item and friend that you gave the food item to.
 
 <img src="./ScreenShots/accpetRequest.png" alt="image highlighting accpet button">
 
