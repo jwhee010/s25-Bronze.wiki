@@ -16,11 +16,11 @@ If the user needs mark food from their inventory as consumed or spoiled they fir
 
 ### Request Food
 
-If the users friends have marked food items as shareable the user will be able to see the friends food items. If the user sees food items that they want to recieve from their friends then they can send a request to food the food item that they desire.
+If the user's friends have marked food items as shareable the user will be able to see the friends food items in the Request Friends Food list. If the user sees food items that they want to receive from their friends then they can send a request for the food item they desire, by clicking the request button next to that food item.
 
 ### Share Food
 
-If user wants to share a fooe item that they have in their inventory they can mark that food item as shareable. When the food item is marked as shareable it becomes visible to the users friends who can then send request for the marked foods. After recieving request the user can then accept the request from the friend for the food item and share that item with that friends. When the request is accepted the food item is then transfered to the accepts friends inventory.
+If the user wants to share a food item that they have in their inventory they can mark that food item as shareable, by pressing the share button next to the food item. When the food item is marked as shareable it becomes visible to the user's friends who can then send requests for the marked foods. After receiving requests the user can then accept the request from their friend for the food item and share that item with that friend. When the request is accepted the food item is transfered to the friend's inventory.
 
 ### Manage Account
 
