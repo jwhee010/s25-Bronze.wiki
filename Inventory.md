@@ -23,7 +23,7 @@ Item name and item storage are all manually entered via text input. Item quantit
 Upon form completion it can be submitted by clicking the submit button or cancelled via the cancel button.
 
 <img src="./ScreenShots/ATI2.png" width="400" height="500" alt="An image of the Add to Inventory form">
-<p><em>Image of the Add to Inventory form</em></p>
+<p><em>Image of the Add to Inventory Form</em></p>
 
 ## Remove From Inventory Form
 
@@ -41,4 +41,4 @@ The form features a drop down menu that allows the user to select from any of th
 To complete form submission users can click on either the consumed or spoiled button depending on if they used the food item before it went to waste. LivelyShelfs makes use of this information for predictive waste analysis. The form can be cancelled at any time by clicking the cancel button.
 
 <img src="./ScreenShots/consumedSpoiled2.png" width="400" height="400" alt="An image of the Consumed/Spoiled Form">
-<p><em>Image of the Consumed/Spoiled form</em></p>
+<p><em>Image of the Consumed/Spoiled Form</em></p>
