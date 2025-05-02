@@ -16,7 +16,7 @@ The Inventory Display allows the user to view food items in their inventory. It 
 
 ## Add to Inventory Form
 
-The Add to Inventory form allows users to enter the item name, item quantity, purchase date, and where the item will be stored. LivelyShelfs uses this information to estimate the spoiliage date of food items and then uploads them on to the inventory display. The Add to inventory form can be opened by clicking on the Add to Inventory Button.
+The Add to Inventory form allows users to enter the item name, item quantity, purchase date, and where the item will be stored. LivelyShelfs uses this information to estimate the spoiliage date of food items and then uploads them on to the inventory display. The Add to inventory form can be opened by clicking on the Add to Inventory button.
 
 Item name and item storage are all manually entered via text input. Item quantity can be manually entered or cycled through using arrow buttons on the right side of the input box. Purchase date is entered by clicking on a date on a calendar pop-up.
 
