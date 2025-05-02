@@ -14,8 +14,13 @@ The Remove Item from Inventory process will allow the user to remove items from 
 
 If the user needs mark food from their inventory as consumed or spoiled they first need to navigate other the inventory page. From there users can click on the Consumed/Spoiled Form. They can select the food item from their inventory via a drop down menu. Users can either manually enter the quantity of food items they wish to affect or use arrow keys to change the quantity. Finally they can click on consumed or spoiled if they used the food or wasted the food. If they wish to exit the form without submitting they can click the cancel button.
 
-### Share with Friends
-If a user has food they wish to share they can mark the food item as shareable. The food item will then appear in their Friends Shelf Friends section as a food item they can request. Your friends can then send a request for the food item that the user set as shareable. Then the user can accept one of the requests when they have given the food item with a Shelf Friend.
+### Request Food
+
+If the user sees a food item that on of their Shelf Friends has decided to share, then the user can send a request to that friend for the food item. This request can then be seen by their Shelf Friend.
+
+### Share Food
+
+A user can share food by marking as shareable and then receive requests for the shared food items. They can then except these requests and share the food.
 
 ### Manage Account
 

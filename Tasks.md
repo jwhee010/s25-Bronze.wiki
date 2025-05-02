@@ -35,3 +35,6 @@
 - When the user has logged in and is on the dashboard page they can click on the navbar link to go to the recommendations page.
 - At the top of the recommendations page the user can see food items they have that are spoiling soon. Scrolling down the user can see recipes that make use of food items that will expire soon. The recipes include the ingredients they will need and directions to follow.
 - To leave the recommendations page the user can click on any of the other links on the navbar to go to a different page.
+
+### Share with Friends
+If a user has food they wish to share they can mark the food item as shareable. The food item will then appear in their Friends Shelf Friends section as a food item they can request. Your friends can then send a request for the food item that the user set as shareable. Then the user can accept one of the requests when they have given the food item with a Shelf Friend.
