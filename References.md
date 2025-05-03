@@ -1,8 +1,8 @@
+# References
+
 
 **Authors: Chase Murray**
 ***
-
-### References
 
 [1] Igini, Martina. “10 Food Waste Statistics in America.” *Earth.org*, 23 Nov. 2022, [earth.org/food-waste-in-america/](http://earth.org/food-waste-in-america/). Accessed 14 Sept. 2024.
 
